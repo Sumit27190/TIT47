@@ -185,4 +185,8 @@ module.exports = mongoose.model(
 
 ## Problem as data volume increases
 
-###
+### Slow Query Performance
+- use indexing
+
+### No of Read requests incresases 
+- Using a catching tool
